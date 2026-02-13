@@ -1,0 +1,156 @@
+body{
+    background-color: rgb(0, 0, 53);
+    color: rgb(255, 255, 255);
+    font-family: "Tektur", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    margin:0px
+}
+nav{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(3, 3, 83);
+}
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    align-items: center;
+}
+nav ul li{
+    margin: 0 23px;
+}
+.right{
+    font-weight: 700;
+    font-size:50px;
+}
+.First{
+    display: flex;
+    justify-content: space-around;
+    align-items:center;
+    margin: 40px;
+}
+.leftSection{
+   font-family: "Poiret One", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+    font-size: 3rem;
+}
+.rightSection img{
+    height: 400px;
+    margin:40px;
+
+}
+.rightSection{
+    display: flex;
+    justify-content: right;
+    margin-left: 30px;;
+}
+.name{
+    color: rgb(120, 93, 220);
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover{
+    color: rgb(120, 93, 220);
+}
+#element{
+    color: rgb(120, 93, 220);
+}
+.Second h1{
+    margin:auto;
+    max-width: 80vw;
+    font-size: 1.4rem;
+
+}
+hr{
+    width:auto;
+    color: rgb(120, 93, 220);
+    margin:30px;
+}
+.Second{
+    height: 80vh;
+}
+.Second .box{
+    background-color: rgb(120, 93, 220);
+    width: 80vw;
+    height: 2px;
+    margin: auto;
+}
+.Second .hline{
+    background-color: rgb(255, 255, 255);
+    width: 80vw;
+    height: 1px;
+    margin: 150px;
+    display: flex;
+    justify-content: space-around;
+}
+.Second .vertical{
+    background-color: rgb(255, 255, 255);
+    width: 1px;
+    height: 126px;
+    margin-left: 0px;
+}
+.Second .hline .vertical .txt1{
+    font-family: "Poiret One", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+    font-size: 1rem;
+    margin-top:93px;
+}
+.Second .hline .vertical .txt2{
+    font-family: "Poiret One", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+    font-size: 1rem;
+    margin-top:93px;
+}
+.Second .hline .vertical .txt3{
+    font-family: "Poiret One", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+    font-size: 1rem;
+    margin-top:93px;
+}
+.Second .hline .vertical .txt4{
+    font-family: "Poiret One", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+    font-size: 1rem;
+    margin-top:93px;
+}
+.Second .hline .vertical .txt5{
+    font-family: "Poiret One", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+    font-size: 1rem;
+    margin-top:93px;
+}
+.Second .hline .vertical .imgtop1{
+    width: 23px;
+    position: relative;
+    top: -31px;
+    left: -11px;
+}
+.Second .hline .vertical .imgtop2{
+    width: 23px;
+    position: relative;
+    top: -124px;
+    left: -11px;
+}.Second .hline .vertical .imgtop3{
+    width: 23px;
+    position: relative;
+    top: -124px;
+    left: -11px;
+}.Second .hline .vertical .imgtop4 {
+    width: 23px;
+    position: relative;
+    top: -124px;
+    left: -11px;
+}
